@@ -1,0 +1,5 @@
+grades.pdf
+grades.csv
+grades_clean.csv
+*.pdf
+venv/
