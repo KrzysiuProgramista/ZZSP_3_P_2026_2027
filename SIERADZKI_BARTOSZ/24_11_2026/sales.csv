@@ -1,0 +1,101 @@
+date,region,product,category,quantity,unit_price
+2010-02-02,Europe,Clothes,Clothing,2269,109.28
+2010-02-06,Middle East and North Africa,Cosmetics,Health & Beauty,7234,437.2
+2010-05-07,Sub-Saharan Africa,Fruits,Food & Beverage,5822,9.33
+2010-05-28,Australia and Oceania,Baby Food,Food & Beverage,9925,255.28
+2010-06-30,Australia and Oceania,Clothes,Clothing,9905,109.28
+2010-10-24,Europe,Office Supplies,Home & Office,8287,651.21
+2010-10-30,Middle East and North Africa,Clothes,Clothing,6116,109.28
+2010-11-26,Europe,Cosmetics,Health & Beauty,7910,437.2
+2010-12-23,Europe,Personal Care,Health & Beauty,273,81.73
+2010-12-30,Asia,Household,Home & Office,3830,668.27
+2011-01-04,Sub-Saharan Africa,Snacks,Food & Beverage,4085,152.58
+2011-01-16,Sub-Saharan Africa,Beverages,Food & Beverage,8829,47.45
+2011-02-08,Central America and the Caribbean,Beverages,Food & Beverage,8156,47.45
+2011-04-23,Sub-Saharan Africa,Household,Home & Office,4187,668.27
+2011-05-26,Sub-Saharan Africa,Beverages,Food & Beverage,5741,47.45
+2011-06-24,Asia,Vegetables,Food & Beverage,124,154.06
+2011-07-26,Sub-Saharan Africa,Clothes,Clothing,888,109.28
+2011-09-15,Asia,Vegetables,Food & Beverage,3732,154.06
+2011-11-07,Sub-Saharan Africa,Office Supplies,Home & Office,5518,651.21
+2011-11-11,Asia,Fruits,Food & Beverage,6267,9.33
+2011-11-22,Middle East and North Africa,Fruits,Food & Beverage,3784,9.33
+2011-11-26,Sub-Saharan Africa,Office Supplies,Home & Office,3457,651.21
+2012-01-05,Europe,Household,Home & Office,282,668.27
+2012-01-11,Sub-Saharan Africa,Office Supplies,Home & Office,1266,651.21
+2012-02-10,Sub-Saharan Africa,Household,Home & Office,5367,668.27
+2012-02-16,Europe,Office Supplies,Home & Office,3987,651.21
+2012-02-17,North America,Personal Care,Health & Beauty,6422,81.73
+2012-03-18,Sub-Saharan Africa,Vegetables,Food & Beverage,6457,154.06
+2012-04-01,Asia,Office Supplies,Home & Office,6708,651.21
+2012-04-23,Europe,Clothes,Clothing,1673,109.28
+2012-04-30,Middle East and North Africa,Fruits,Food & Beverage,522,9.33
+2012-05-26,Sub-Saharan Africa,Household,Home & Office,2370,668.27
+2012-05-29,Europe,Baby Food,Food & Beverage,8614,255.28
+2012-06-07,Sub-Saharan Africa,Cereal,Food & Beverage,2117,205.7
+2012-06-08,Sub-Saharan Africa,Clothes,Clothing,3482,109.28
+2012-06-13,Middle East and North Africa,Office Supplies,Home & Office,2021,651.21
+2012-07-08,Sub-Saharan Africa,Personal Care,Health & Beauty,8656,81.73
+2012-07-17,Sub-Saharan Africa,Vegetables,Food & Beverage,8082,154.06
+2012-07-31,Australia and Oceania,Meat,Food & Beverage,5908,421.89
+2012-08-22,Central America and the Caribbean,Cereal,Food & Beverage,2804,205.7
+2012-09-17,Europe,Cosmetics,Health & Beauty,8661,437.2
+2012-09-18,Middle East and North Africa,Clothes,Clothing,7884,109.28
+2012-10-06,Europe,Vegetables,Food & Beverage,171,154.06
+2012-10-21,Europe,Household,Home & Office,4513,668.27
+2013-02-01,Sub-Saharan Africa,Office Supplies,Home & Office,5062,651.21
+2013-03-25,Middle East and North Africa,Cereal,Food & Beverage,4063,205.7
+2013-04-23,Asia,Office Supplies,Home & Office,5010,651.21
+2013-06-09,Australia and Oceania,Cereal,Food & Beverage,682,205.7
+2013-06-26,Europe,Baby Food,Food & Beverage,4750,255.28
+2013-07-05,Middle East and North Africa,Cosmetics,Health & Beauty,9892,437.2
+2013-07-20,Australia and Oceania,Cosmetics,Health & Beauty,9654,437.2
+2013-08-18,Sub-Saharan Africa,Fruits,Food & Beverage,9606,9.33
+2013-09-17,Sub-Saharan Africa,Fruits,Food & Beverage,7637,9.33
+2013-10-11,Sub-Saharan Africa,Cosmetics,Health & Beauty,4477,437.2
+2013-10-13,Central America and the Caribbean,Cosmetics,Health & Beauty,1705,437.2
+2013-12-29,Sub-Saharan Africa,Personal Care,Health & Beauty,2125,81.73
+2014-02-03,Sub-Saharan Africa,Baby Food,Food & Beverage,5559,255.28
+2014-02-19,Asia,Personal Care,Health & Beauty,4901,81.73
+2014-04-07,Sub-Saharan Africa,Cosmetics,Health & Beauty,7215,437.2
+2014-04-18,Sub-Saharan Africa,Cereal,Food & Beverage,6593,205.7
+2014-05-02,Europe,Office Supplies,Home & Office,1779,651.21
+2014-05-14,Europe,Baby Food,Food & Beverage,7450,255.28
+2014-06-20,Sub-Saharan Africa,Fruits,Food & Beverage,8102,9.33
+2014-07-07,Australia and Oceania,Beverages,Food & Beverage,9389,47.45
+2014-07-18,Europe,Beverages,Food & Beverage,5124,47.45
+2014-08-02,Sub-Saharan Africa,Clothes,Clothing,4168,109.28
+2014-09-08,Australia and Oceania,Fruits,Food & Beverage,2187,9.33
+2014-10-13,Australia and Oceania,Fruits,Food & Beverage,5398,9.33
+2014-10-14,Europe,Clothes,Clothing,7842,109.28
+2014-10-28,Australia and Oceania,Beverages,Food & Beverage,9379,47.45
+2014-11-06,North America,Household,Home & Office,6954,668.27
+2015-01-16,Asia,Household,Home & Office,8250,668.27
+2015-02-04,Australia and Oceania,Baby Food,Food & Beverage,2974,255.28
+2015-02-23,Europe,Cosmetics,Health & Beauty,2847,437.2
+2015-04-01,Sub-Saharan Africa,Beverages,Food & Beverage,5430,47.45
+2015-04-25,Sub-Saharan Africa,Clothes,Clothing,7342,109.28
+2015-07-14,Sub-Saharan Africa,Personal Care,Health & Beauty,6070,81.73
+2015-07-30,North America,Personal Care,Health & Beauty,5767,81.73
+2015-07-31,Europe,Baby Food,Food & Beverage,1273,255.28
+2015-08-14,Middle East and North Africa,Fruits,Food & Beverage,673,9.33
+2015-10-27,Australia and Oceania,Office Supplies,Home & Office,2924,651.21
+2015-11-14,Asia,Clothes,Clothing,5930,109.28
+2016-03-29,Sub-Saharan Africa,Cereal,Food & Beverage,962,205.7
+2016-05-07,Europe,Personal Care,Health & Beauty,5070,81.73
+2016-06-01,Sub-Saharan Africa,Vegetables,Food & Beverage,1485,154.06
+2016-06-30,Central America and the Caribbean,Snacks,Food & Beverage,2225,152.58
+2016-07-25,Central America and the Caribbean,Clothes,Clothing,5498,109.28
+2016-10-23,Europe,Beverages,Food & Beverage,4660,47.45
+2016-11-15,Middle East and North Africa,Cosmetics,Health & Beauty,6489,437.2
+2016-11-19,Asia,Cosmetics,Health & Beauty,6952,437.2
+2016-12-06,Sub-Saharan Africa,Office Supplies,Home & Office,948,651.21
+2016-12-31,Europe,Cosmetics,Health & Beauty,8867,437.2
+2017-01-13,Asia,Clothes,Clothing,8263,109.28
+2017-01-14,Sub-Saharan Africa,Meat,Food & Beverage,4767,421.89
+2017-02-08,Central America and the Caribbean,Household,Home & Office,8974,668.27
+2017-02-25,Sub-Saharan Africa,Snacks,Food & Beverage,7327,152.58
+2017-03-11,Sub-Saharan Africa,Personal Care,Health & Beauty,3015,81.73
+2017-05-08,Central America and the Caribbean,Personal Care,Health & Beauty,6409,81.73
+2017-05-20,Sub-Saharan Africa,Cereal,Food & Beverage,8656,205.7
+2017-05-22,Europe,Cosmetics,Health & Beauty,1815,437.2

@@ -1,0 +1,6 @@
+# Private grade data - never commit (project privacy rule)
+oceny.csv
+grades.csv
+grades_raw.csv
+work/
+oceny_*_old.csv
