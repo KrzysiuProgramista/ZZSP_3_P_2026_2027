@@ -1,0 +1,17 @@
+source_country,attack_type,incidents,rank
+Brazil,Brute Force,16,1.0
+Brazil,DDoS,14,2.0
+China,Brute Force,32,1.0
+China,Phishing,17,2.0
+Germany,Brute Force,18,1.0
+Germany,Port Scan,15,2.0
+India,Brute Force,15,1.0
+India,DDoS,13,2.0
+Netherlands,Phishing,15,1.0
+Netherlands,Brute Force,13,2.0
+Russia,Brute Force,20,1.0
+Russia,Phishing,12,2.0
+United Kingdom,Phishing,14,1.0
+United Kingdom,Brute Force,11,2.0
+United States,Brute Force,45,1.0
+United States,Phishing,45,2.0

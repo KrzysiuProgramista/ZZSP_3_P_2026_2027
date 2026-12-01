@@ -1,0 +1,49 @@
+attack_type,target_asset,incidents,blocked_rate,compromise_rate
+Brute Force,API Server,7,1.0,0.0
+Brute Force,Database,7,0.7142857142857143,0.14285714285714285
+Brute Force,Employee Laptop,6,0.16666666666666666,0.16666666666666666
+Brute Force,File Server,3,1.0,0.0
+Brute Force,Mail Gateway,7,0.8571428571428571,0.0
+Brute Force,VPN Gateway,79,0.6835443037974683,0.05063291139240506
+Brute Force,Web Server,61,0.6885245901639344,0.08196721311475409
+Credential Stuffing,API Server,10,0.7,0.1
+Credential Stuffing,Database,9,0.7777777777777778,0.0
+Credential Stuffing,Employee Laptop,16,0.9375,0.0
+Credential Stuffing,File Server,4,0.75,0.0
+Credential Stuffing,Mail Gateway,14,0.5714285714285714,0.07142857142857142
+Credential Stuffing,VPN Gateway,14,0.6428571428571429,0.0
+Credential Stuffing,Web Server,12,0.5,0.08333333333333333
+DDoS,API Server,30,0.5333333333333333,0.1
+DDoS,Database,4,0.25,0.0
+DDoS,Employee Laptop,4,0.5,0.25
+DDoS,File Server,2,0.0,0.0
+DDoS,Mail Gateway,4,0.75,0.0
+DDoS,VPN Gateway,2,1.0,0.0
+DDoS,Web Server,49,0.46938775510204084,0.30612244897959184
+Malware,API Server,8,0.5,0.0
+Malware,Database,15,0.4,0.13333333333333333
+Malware,Employee Laptop,9,0.7777777777777778,0.2222222222222222
+Malware,File Server,4,0.75,0.0
+Malware,Mail Gateway,10,0.6,0.3
+Malware,VPN Gateway,9,0.7777777777777778,0.0
+Malware,Web Server,16,0.5625,0.125
+Phishing,API Server,3,0.3333333333333333,0.0
+Phishing,Database,5,1.0,0.0
+Phishing,Employee Laptop,64,0.65625,0.0625
+Phishing,File Server,3,0.3333333333333333,0.0
+Phishing,Mail Gateway,57,0.6842105263157895,0.08771929824561403
+Phishing,VPN Gateway,3,1.0,0.0
+Phishing,Web Server,4,0.75,0.0
+Port Scan,API Server,8,0.75,0.25
+Port Scan,Database,11,0.5454545454545454,0.09090909090909091
+Port Scan,Employee Laptop,15,0.5333333333333333,0.13333333333333333
+Port Scan,File Server,4,0.5,0.25
+Port Scan,Mail Gateway,20,0.65,0.0
+Port Scan,VPN Gateway,10,0.8,0.0
+Port Scan,Web Server,9,0.5555555555555556,0.1111111111111111
+SQL Injection,API Server,25,0.52,0.08
+SQL Injection,Database,29,0.7241379310344828,0.13793103448275862
+SQL Injection,Employee Laptop,2,1.0,0.0
+SQL Injection,File Server,1,1.0,0.0
+SQL Injection,Mail Gateway,4,1.0,0.0
+SQL Injection,Web Server,28,0.5714285714285714,0.21428571428571427
